@@ -22,7 +22,7 @@ const projectsPage = () => {
 
         <FramerWrapper y={0} x={200}>
           <p className="w-full font-poppins text-lg text-primary max-sm:text-base">
-            I love to build cool projects. Here, you'll find a curated
+            I love to build cool projects. Here, you will find a curated
             collection of my creative endeavors and technical projects.
             Each piece represents a journey of innovation, problem-solving
             and continuous learning. Feel free to explore my work.
