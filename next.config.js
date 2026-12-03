@@ -5,14 +5,14 @@ const nextConfig = {
     '@react-email/render',
   ],
 
-  // images: {
-  //   remotePatterns: [
-  //     {
-  //       protocol: 'https',
-  //       hostname: 'cdn.jsdelivr.net',
-  //     },
-  //   ],
-  // },
+  images: {
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'cdn.jsdelivr.net',
+      },
+    ],
+  },
 };
 
 module.exports = nextConfig;
