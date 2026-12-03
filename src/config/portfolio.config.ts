@@ -346,7 +346,7 @@ export const portfolioConfig = {
     {
       title: "Afribyte Solutions",
       description:
-        "This is the official website of the German/Cameroonian software development company Afribyte Solutions. The website showcases the company's services, portfolio and contact information.",
+        "This is the official website of the German/Cameroonian software development company Afribyte Solutions. The website showcases the companys services, portfolio and contact information.",
       tags: ["FrontEnd Development", "Next.js", "Graphic Design"],
       category: "Web Application",
       link: "https://afribytesolutions.com/",
