@@ -9,7 +9,7 @@ const ContactForm = () => {
         {/* Heading */}
         <div className="mb-12 text-center">
           <h2 className="icon_underline text-3xl font-bold md:text-4xl">
-            Let's Connect
+            Lets Connect
           </h2>
           <p className="mt-4 text-muted-foreground">
             Have a project, opportunity or just want to say hello? Feel free to
